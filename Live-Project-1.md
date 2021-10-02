@@ -6,6 +6,12 @@
    your friends or loved ones. In a world with active users of 1 billion per
    month, 90% of instagram aacount users follow the business pages where 50% 
    of them get the information regarding new products through Instagram app.
-   It also provides the various  tool's to its users to promote the products &    
-   services which helps in building brand effectiveness and support the 
-   company culture.
+   It also provides the various  tool's to its Business account users to 
+   promote their products and helps them in building brand effectiveness 
+   and support the company culture.
+
+   
+
+
+## Instagram promotion 
+   After 
