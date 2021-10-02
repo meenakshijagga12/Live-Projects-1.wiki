@@ -11,7 +11,5 @@
    and support the company culture.
 
    
-
-
 ## Instagram promotion 
-   After  
+   After [creating an Instagram business account ](https://www.tailwindapp.com/blog/how-to-create-an-instagram-business-account-and-why-youd-want-to) 
