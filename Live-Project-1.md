@@ -12,4 +12,8 @@
 
    
 ## Instagram promotion 
-   After [creating an Instagram business account ](https://www.tailwindapp.com/blog/how-to-create-an-instagram-business-account-and-why-youd-want-to) 
+   After [creating a business account ](https://www.tailwindapp.com/blog/how-to-create-an-instagram-business-account-and-why-youd-want-to) Instagram 
+   provides the various opportunities to its users to promote their products 
+   with the help of Ad tool's whose aim is to  engage more and create awareness 
+   regarding the brand which further result in more website visitings, more 
+   profile visitings or more messages as per the choice.
