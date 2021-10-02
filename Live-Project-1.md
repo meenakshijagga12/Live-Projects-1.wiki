@@ -1,4 +1,4 @@
-[https://www.tailwindapp.com/blog/how-to-create-an-instagram-business-account-and-why-youd-want-to](https://www.tailwindapp.com/blog/how-to-create-an-instagram-business-account-and-why-youd-want-to)
+
 
 ## Sumaary 
    Instagram is an awesome, useful and platform to generate any kind of small
