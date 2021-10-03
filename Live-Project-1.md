@@ -45,7 +45,7 @@ group or a particular gender . For example: [Dove](https://www.instagram.com/dov
    Instagram features are the most used factors not just by [Business account users](https://www.tailwindapp.com/blog/how-to-create-an-instagram-business-account-and-why-youd-want-to) but almost by every 
 [Instagram user](https://metricool.com/create-an-instagram-account/). With its launch in Indian for IOS in October 2010 and for Android version in April 2012 it has been [updated ](https://embedsocial.com/blog/new-instagram-features/) several times, which has resulted in raising several other opportunities for attracting and engaging with the Instagram audience other then using it for just a fun.
 
-Instagram features like, [Profile picture ](https://skedsocial.com/blog/instagram-profile-picture/), [Instagram bio](https://www.alphr.com/instagram-edit-bio/), [ Stories ](https://www.lifewire.com/post-a-story-on-instagram-5069910), [ Gifs](https://mashable.com/article/instagram-stories-copy-paste-gif-images-how-to), [hastags ](https://www.socialmediaexaminer.com/how-to-use-instagram-hashtags-business-guide-marketers/), [IGTV videos](https://www.businessinsider.com/how-to-post-on-igtv), 
+Instagram features like, [Profile picture ](https://skedsocial.com/blog/instagram-profile-picture/), [Instagram bio](https://www.alphr.com/instagram-edit-bio/), [ Stories ](https://www.lifewire.com/post-a-story-on-instagram-5069910), [Geo locations](https://www.wikihow.tech/Add-Your-Location-to-Instagram-Posts-on-iPhone-or-iPad), [ Gifs](https://mashable.com/article/instagram-stories-copy-paste-gif-images-how-to), [hastags ](https://www.socialmediaexaminer.com/how-to-use-instagram-hashtags-business-guide-marketers/), [IGTV videos](https://www.businessinsider.com/how-to-post-on-igtv), 
   [reels](https://later.com/blog/create-instagram-reels/), [Tags](http://www.businessinsider.com/how-to-tag-someone-on-instagram), [Group chats](https://www.alphr.com/create-instagram-group/), [Emojis](https://bloggerpunit.com/add-emojis-emoticons-instagram-post-android-ios/),
  [Live broadcasts ](https://www.socialmediaexaminer.com/how-to-use-instagram-live-video-chat-business/), [Sharing and repostings](https://sharethis.com/best-practices/2020/03/how-to-share-a-post-on-instagram/) of posts etc, has really helped its users to generate more opportunities and chances in a lot easier way.
 
@@ -76,3 +76,19 @@ Going live and talking  about the products and brands at a times while answering
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_163925.jpg)
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_163903.jpg)
+
+### * Geolocation
+Adding Geolocation or locals places on your location can be helpful in  generating business with the help local traders or local buyers other far away buyers.
+
+
+
+
+
+
+
+
+
+
+
+
+
