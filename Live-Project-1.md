@@ -111,7 +111,7 @@ Meme marketing is also the effective type of marketing strategy used by the comp
 tricks and its strategies, with the wide spreading of memes on almost every platform and social media apps it has gain and succeeded in catching the audience intrest, while trying to catch their determine needs,want of the target market.
 
 For example: In this meme [Nescafe](https://www.instagram.com/nescafe/) has been centralized resulting in its marketing even though secretly. 
-
+![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_202003.jpg)
 
 In this Another example of meme 
 [Coffe with karan](https://www.instagram.com/koffeewithkarann/) the realty show has been targeted while two famous personalities has also been in the center attention.
