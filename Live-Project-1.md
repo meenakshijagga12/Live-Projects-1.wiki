@@ -58,6 +58,7 @@ Instagram features like, [Profile picture ](https://skedsocial.com/blog/instagra
 
 Posting about the products with [Call to Action ](https://www.plannthat.com/call-to-action-instagram/) on your stories, using GIFs, emojies, [accounts tags](https://localiq.com/blog/how-to-tag-someone-on-instagram/) can interest the audience and revolutionize the brands.
 
+![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211003-164018.jpg)
 
 
 
