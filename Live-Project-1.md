@@ -31,7 +31,7 @@
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211002-175913.jpg)
 
 The promotion further results with the goals of getting more website visitors, more profile visitors or more messages from a selected audience of certain age
-group or a particular gender . For example: [Dove](https://www.instagram.com/dove/?hl=eni) whose aim is to reach more number number of women's.
+group or a particular gender . For example: [Dove](https://www.instagram.com/dove/?hl=eni) whose aim is to reach more women's.
 
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211002-180020.jpg)
