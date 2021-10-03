@@ -102,4 +102,4 @@ Affiliate marketing for sure helps in generating, boosting and increasing the bu
 ### Influence marketing 
 Influence marketing is one of the most growing marketing strategies which had resulted in sudden spead up in economy, big and small companies around the world hire the Influencers or famous personalities such as Celebrities, Cricketers, Athletes, Models, bloggers etc to do adds and sponser company products on different and personal platforms and accounts. For example Virat Kholi's adds about
 [Great Learning ](https://www.instagram.com/greatlearningofficial/?hl=en) app which has motivated large number of poeple to reach and download the app and subscribe it, another example is of M.S Dhoni
-[Sunset yippe](https://www.instagram.com/p/CCT425Ih03M/?hl=en)[Sunfeast Yippee](https://www.instagram.com/sunfeast_yippee/?hl=en) which has charmed the large number of users and people of almost every group to try it.
+[Sunfeast Yippee](https://www.instagram.com/sunfeast_yippee/?hl=en) which has charmed the large number of users and people of almost every group to try it.
