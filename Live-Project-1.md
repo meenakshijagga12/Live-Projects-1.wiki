@@ -51,5 +51,15 @@ Instagram features like, [Profile picture ](https://skedsocial.com/blog/instagra
 ###  * Profile picture 
  Profile picture and personal bio are two of the Instagram feature out many others which can be really helpful in drawing attention towards your page, product and brand.
 
+![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211003-145448.jpg)
+
+
+### * Instagram stories
+
+Posting about the products with [Call to Action ](https://www.plannthat.com/call-to-action-instagram/) on your stories, using GIFs, emojies, [accounts tags](https://localiq.com/blog/how-to-tag-someone-on-instagram/) can interest the audience and revolutionize the brands.
+
+
+
+
 
 
