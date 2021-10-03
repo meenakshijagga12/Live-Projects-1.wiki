@@ -118,6 +118,15 @@ In this Another example of meme
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_202022.jpg)
 
 
+### Music Marketing.
+Music marketing has also been helpful for several advertising companies 
+while its continous running ads and sponsorships for the music apps and other 
+types of products and brands.
+Famous personalities and singers are mostly the center of these type of marketing strategies trying to target the normal audience because of their fantasy and followings on different social media platforms. For example
+[Spotify ](https://www.instagram.com/spotify/?hl=en) runs several ads with paid sponsorships to different famous celebrities and singers.
+
+
+
 
 
 
