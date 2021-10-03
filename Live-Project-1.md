@@ -16,16 +16,17 @@
 
    
 ## Instagram promotion 
-   [ Business account ](https://www.tailwindapp.com/blog/how-to-create-an-instagram-business-account-and-why-youd-want-to) on Instagram  provides 
-   the various opportunities to its users to promote their products,
-   with the help of Ad tool's whose goals is to engage more and create brand 
-  awareness, with the further aims of more website visitors, more profile 
-  visitors or more messages.
-
   
+   Ad tool's on Instagram provides the various opportunities to its 
+  [ Business account ](https://www.tailwindapp.com/blog/how-to-create-an-instagram-business-account-and-why-youd-want-to) users to promote their 
+   products by of 
+   offering them to buy a sponsorship for a chosen period of time or 
+   days with the goals of reaching and engaging with the estimated number of 
+   users and creating brand awareness amongst them.
+
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211002-175840.jpg)
    
-
+![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211002-180020.jpg)
 
 
 
