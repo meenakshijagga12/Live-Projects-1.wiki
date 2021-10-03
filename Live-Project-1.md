@@ -97,7 +97,7 @@ Affiliate marketing is the most used type of marketing strategy used by the busi
 
 Affiliate marketing for sure helps in generating, boosting and increasing the business.
 
-
+![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_194218.jpg)
 
 
 
