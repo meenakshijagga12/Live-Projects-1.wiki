@@ -85,7 +85,9 @@ Adding Geolocation or locals places on your location can be helpful in  generati
 
 ## Instagram Marketing 
 Instagram marketing is becoming the most used amd running trends growing with the craze of aap. With different types of marketing techniques such as affiliate marketing, influence marketing, meme marketing, it is the great trait 
-to catch the target audience with the increase in brand awareness, sharping the business strategies,  
+to catch the target audience with the increase in brand awareness, sharping the business strategies, boost sales and interest the audience.
+
+
 
 
 
