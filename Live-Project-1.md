@@ -1,11 +1,10 @@
- # 5 Ways to Generate Business from Instagram 
+
+# 5 Ways to Generate Business from Instagram 
+
+
+![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/acf4ba6fd987a68f0ca50adcd06c5e67.jpg) 
  
-                        
-
-
-
-
-## Summary 
+ ## Summary 
    Instagram is an awesome, useful and platform to generate any kind of small
    and big businesses other than sharing photos, videos and fun moments with 
    your friends or loved ones. In a world with active users of 1 billion per
@@ -17,11 +16,11 @@
 
    
 ## Instagram promotion 
-   After [creating a business account ](https://www.tailwindapp.com/blog/how-to-create-an-instagram-business-account-and-why-youd-want-to) Instagram 
-   provides the various opportunities to its users to promote their products 
-   with the help of Ad tool's whose aim is to  engage more and create awareness 
-   regarding the brand which further result in more website visitors, more 
-   profile visitors or more messages with 
+   [ Business account ](https://www.tailwindapp.com/blog/how-to-create-an-instagram-business-account-and-why-youd-want-to) on Instagram  provides 
+   the various opportunities to its users to promote their products 
+   with the help of Ad tool's which aim is to  engage more and create 
+   awareness regarding the brand whose goals are to generate result more 
+   website visitor's, more  profile visitors or more messages with 
 
   
 
