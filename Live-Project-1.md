@@ -65,3 +65,8 @@ Posting about the products with [Call to Action ](https://www.plannthat.com/call
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_151001.jpg)
 
+### * Live broadcasts & group chats
+
+Going live and talking  about the products and brands at a times while answering the questions and doubts of buyers even through group chats or face timing sometimes can leave the audience thinking about a seller's concern about his/her own product, while replying and conversing with your audience as much as possible will only lead your company culture towards a good relationship with the buyer.
+
+
