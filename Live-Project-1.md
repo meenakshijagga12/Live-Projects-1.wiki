@@ -18,9 +18,9 @@
 ## Instagram promotion 
    [ Business account ](https://www.tailwindapp.com/blog/how-to-create-an-instagram-business-account-and-why-youd-want-to) on Instagram  provides 
    the various opportunities to its users to promote their products 
-   with the help of Ad tool's which aim is to  engage more and create 
-   awareness regarding the brand whose goals are to generate result more 
-   website visitor's, more  profile visitors or more messages with 
+   with the help of Ad tool's whose goals is to engage more and create brand 
+  awareness, with the further aims of more website visitors, more profile 
+  visitors or more messages.
 
   
 
