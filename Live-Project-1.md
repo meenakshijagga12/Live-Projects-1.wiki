@@ -103,3 +103,15 @@ Affiliate marketing for sure helps in generating, boosting and increasing the bu
 Influence marketing is one of the most growing marketing strategies which had resulted in sudden spead up in economy, big and small companies around the world hire the Influencers or famous personalities such as Celebrities, Cricketers, Athletes, Models, bloggers etc to do adds and sponser company products on different and personal platforms and accounts. For example Virat Kholi's adds about
 [Great Learning ](https://www.instagram.com/greatlearningofficial/?hl=en) app which has motivated large number of poeple to reach and download the app and subscribe it, another example is of M.S Dhoni
 [Sunfeast Yippee](https://www.instagram.com/sunfeast_yippee/?hl=en) which has charmed the large number of users and people of almost every group to try it.
+![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_201926.jpg)
+
+### Meme Marketing 
+
+Meme marketing is also the effective type of marketing strategy used by the companies in large amount . Estimated and called as the future of marketing 
+tricks and its strategies, with the wide spreading of memes on almost every platform and social media apps it has gain and succeeded in catching the audience intrest, while trying to catch their determine needs,want of the target market.
+
+For example: In this meme [Nescafe](https://www.instagram.com/nescafe/) has been centralized resulting in its marketing even though secretly. 
+
+
+In this Another example of meme 
+[Coffe with karan](https://www.instagram.com/koffeewithkarann/) the realty show has been targeted while two famous personalities has also been in the center attention.
