@@ -83,6 +83,9 @@ Adding Geolocation or locals places on your location can be helpful in  generati
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_183317.jpg)
 
+## Instagram Marketing 
+Instagram marketing is becoming the most used amd running trends growing with the craze of aap. With different types of marketing techniques such as affiliate marketing, influence marketing, meme marketing, it is the great trait 
+to catch the target audience with the increase in brand awareness, sharping the business strategies,  
 
 
 
