@@ -126,7 +126,7 @@ Famous personalities and singers are mostly the center of these type of marketin
 [Spotify ](https://www.instagram.com/spotify/?hl=en) runs several ads with paid sponsorships to different famous celebrities and singers.
 
 
-
+![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_205704.jpg)
 
 
 
