@@ -81,7 +81,7 @@ Going live and talking  about the products and brands at a times while answering
 Adding Geolocation or locals places on your location can be helpful in  generating business with the help local traders or local buyers other far away buyers.
 
 
-
+![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_183317.jpg)
 
 
 
