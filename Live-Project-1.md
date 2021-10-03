@@ -87,7 +87,12 @@ Adding Geolocation or locals places on your location can be helpful in  generati
 Instagram marketing is becoming the most used amd running trends growing with the craze of aap. With different types of marketing techniques such as affiliate marketing, influence marketing, meme marketing, it is the great trait 
 to catch the target audience with the increase in brand awareness, sharping the business strategies, boost sales and interest the audience.
 
-## Affiliate marketing
+![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_194157.jpg)
+
+
+
+
+###  Affiliate marketing
 Affiliate marketing is the most used type of marketing strategy used by the business account users, it's also one of the very effecting platform which allows the users to buy the direct video ads and sponsorships.
 
 Affiliate marketing for sure helps in generating, boosting and increasing the business.
