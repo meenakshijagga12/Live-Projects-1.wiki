@@ -5,13 +5,14 @@
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/acf4ba6fd987a68f0ca50adcd06c5e67.jpg) 
  
  ## Summary 
-   Instagram is an awesome, useful and platform to generate any kind of small
-   and big businesses other than sharing photos, videos and fun moments with 
-   your friends or loved ones. In a world with active users of 1 billion per
-   month, 90% of instagram account users follow the business pages where 50% 
-   of them get the information regarding new products through the Instagram 
-   app.It also provides the various  tool's to its Business account users to 
-   promote their products and helps them in building brand effectiveness 
+   Instagram is an awesome, useful and intresting platform to generate any kind 
+   of small and big businesses other than sharing photos, videos and fun 
+   moments with the friends or loved ones. In a world with active users of 1 
+   billion per month, 90% of instagram account users follow the business pages 
+   where 50% of them get the information regarding new products through the 
+   Instagram app.It also provides the various tool's to its Business account 
+   users to promote their products and helps them in building brand 
+   effectiveness 
    and support the company culture. [Geolocations](https://fanbooster.com/blog/instagram-location-tags/), 
 
    
@@ -49,7 +50,7 @@ Instagram features like, [Profile picture ](https://skedsocial.com/blog/instagra
  [Live broadcasts ](https://www.socialmediaexaminer.com/how-to-use-instagram-live-video-chat-business/), [Sharing and repostings](https://sharethis.com/best-practices/2020/03/how-to-share-a-post-on-instagram/) of posts etc, has really helped its users to generate more opportunities and chances in a lot easier way.
 
 ###  * Profile picture 
- Profile picture and personal bio are two of the Instagram feature out many others which can be really helpful in drawing attention towards your page, product and brand.
+ Profile picture and personal bio are two of the Instagram feature out many others which can be really helpful in drawing attention towards the page, product and brand.
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211003-145448.jpg)
 
