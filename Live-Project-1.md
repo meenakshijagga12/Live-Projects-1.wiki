@@ -5,19 +5,33 @@
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/acf4ba6fd987a68f0ca50adcd06c5e67.jpg) 
  
 [Summary](#Summary)
+
 [Instagram promotions](#Instagram-promotions)
+
 [Instagram features ](#Instagram-features)
+
 [Profile picture ](#Profile-picture)
+
 [Instagram stories and Post](#Instagram-stories-and-Post)
+
 [Live broadcasts & group chats](#Live-broadcasts-&-group-chats)
+
 [Geolocation](#Geolocation)
+
 [Instagram Marketing](#Instagram-Marketing)
+
 [Affiliate marketing](#Affiliate-Marketing)
+
 [Influence marketing](#Influence-Marketing)
+
 [Meme Marketing](#Meme-Marketing)
+
 [Music Marketing](#Music-Marketing)
+
 [Linking other accounts to Instagram](#Linking-other-accounts-to-Instagram)
+
 [Real things on Instagram](#Real-things-on-Instagram)
+
 [Bottom line](#Bottom-line)
 
 
