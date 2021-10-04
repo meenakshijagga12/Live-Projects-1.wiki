@@ -6,16 +6,16 @@
  
 [Summary](#Summary)
 
-[Instagram promotions](#Instagram promotions)
+[Instagram promotions] (#Instagram promotions)
 
 
-[Instagram features](#Instagram features)
+[Instagram features] (#Instagram features)
 
-[Profile picture](#Profile picture)
+[Profile picture] (#Profile picture)
 
-[Instagram stories and Post](#Instagram stories and Post)
+[Instagram stories and Post] (#Instagram stories and Post)
 
-[Live broadcasts & group chats](#Live broadcasts & group chats)
+[Live broadcasts & group chats] (#Live broadcasts & group chats)
 
  ## Summary 
    Instagram is an awesome, useful and intresting platform to generate any kind 
