@@ -51,7 +51,7 @@
    Instagram etc.
 
    In today's time with the help of so many provisions and advantages the work 
-   has become easier and intresting and enthralling.
+   has become easier and interesting and enthralling.
 
 
   
@@ -205,7 +205,9 @@ With the expanding trendings of Real life vs Reel life on social media networks,
 # Bottom line
 For every big and small Brands or companies Instagram is the perfect platform for growing the businesses of any kind from any corner of the world. Its doesn't require any high budget hard work but the consumption of time, efforts and new ideas.
 
-With new versions and updates coming Instagram at a times, it has intrigued more and more people only by making salesmans and brands works easy and conditioning them to come with new ideas of ads, sponsorships and marketing strategies, using Instagram features,tools and the facilities of linking other accounts with Instagram aap.
+With new versions and updates coming Instagram at a times, it has intrigued more and more people only by making salesmans and brands works easy and conditioning them to come with new ideas of ads, sponsorships and marketing strategies, using Instagram features,tools and the facilities of linking other accounts with Instagram app.
+
+_______________________________________________________________________________
 
 
 
