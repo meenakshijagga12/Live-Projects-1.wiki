@@ -9,10 +9,23 @@
    of small and big businesses other than sharing photos, videos and fun 
    moments with the friends or loved ones. In a world with active users of 1 
    billion per month, 90% of instagram account users follow the business pages 
-   where 50% of them get the information regarding new products through the 
-   Instagram app.It also provides the various tool's to its Business account 
-   users to promote their products and helps them in building brand 
-   effectiveness 
+   where 50% to 60% of them get the information regarding new products through 
+   the Instagram app.It also provides the various tool's to its Business 
+   account users to promote their products and helps them in building brand 
+   effectiveness.
+    
+   The main motive behind the business pages are to catch the target audience 
+   anyhow whether using paid promotions such as paid ads, sponsorships, 
+   influential marketing, Instagram features, linking othern accounts to
+   Instagram etc.
+
+  
+
+
+
+
+
+
    and support the company culture. [Geolocations](https://fanbooster.com/blog/instagram-location-tags/), 
 
    
@@ -51,6 +64,8 @@ Instagram features like, [Profile picture ](https://skedsocial.com/blog/instagra
 
 ###  * Profile picture 
  Profile picture and personal bio are two of the Instagram feature out many others which can be really helpful in drawing attention towards the page, product and brand.
+
+Bio and profile picture should be actual name of the brand and profile picture should be of Company CEO, salesman or brand icon which always win in drawing usersmattwntions attention.
 
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211003-145448.jpg)
