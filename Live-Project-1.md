@@ -140,7 +140,11 @@ It's called as an awesome idea because linking and promoting to the audience out
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211004_111940.jpg)
 
 ## Real things on Instagram
-No matter how much posting about products,quality of content, stories, highlights,hastags, emojies, Geolocations,memes,gifs, Q&A's contests helps the brands in boosting their sales and while 90% of instagram content is visual and 10% is written content,  studies has shown that according to the growing craze and deeps interest of the audience, users now a days have been found to be seemingly engrossing  wants to knows about the real and perosnal life of sellers with the example of live users 
+No matter how much posting about products,quality of content, stories, highlights,hastags, emojies, Geolocations,memes,gifs, Q&A's contests helps the brands in boosting their sales and while 90% of instagram content is visual and 10% is written content, studies has showed that according to the growing craze and deeps interest of the audience, users now a days have been found to be seemingly riveting in knowimg about the real and perosnal life of sellers with their engrossment and fascination about experimented live example. 
+
+With the expanding trendings of Real life vs Reel life on social media networks, several strategic planners has announced it as a big part in amplifying future businesses.
+
+
 
 
 
