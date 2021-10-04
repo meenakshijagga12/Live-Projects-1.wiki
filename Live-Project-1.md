@@ -8,15 +8,6 @@
 
 [Instagram promotions] (#Instagram promotions)
 
-
-[Instagram features] (#Instagram features)
-
-[Profile picture] (#Profile picture)
-
-[Instagram stories and Post] (#Instagram stories and Post)
-
-[Live broadcasts & group chats] (#Live broadcasts & group chats)
-
  ## Summary 
    Instagram is an awesome, useful and intresting platform to generate any kind 
    of small and big businesses other than sharing photos, videos and fun 
