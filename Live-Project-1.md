@@ -67,7 +67,8 @@ Bio and profile picture should be actual name of the brand and profile picture s
 Posting about the products with [Call to Action ](https://www.plannthat.com/call-to-action-instagram/) on your stories or posts, using GIFs, emojies, [accounts tags](https://localiq.com/blog/how-to-tag-someone-on-instagram/), hastags etc, can interest the audience and revolutionize the brand sale.
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_151028.jpg)
-`These are some points which can help in engaging poeple towards your brand`
+
+These are some points which can help in engaging poeple towards your brand -:
 1. With that adding the questions sticker by running everday biz on the 
    stories while mentioning the products and asking the users about their's or asking them what they like about the page, favorite book, music or why do they follow the page.
 2. Adding the [mentioning srickers](https://www.elitedaily.com/p/heres-how-to-use-instagrams-mention-sticker-to-easily-tag-your-friends-8773805) and 
@@ -75,17 +76,7 @@ Posting about the products with [Call to Action ](https://www.plannthat.com/call
 3. Using [poll stickers](https://about.instagram.com/blog/announcements/introducing-polls-in-instagram-stories) phasing about the weeks and asking the users about their's giving them two options.
 4. Using [quiz srickers ](https://later.com/blog/instagram-stories-quiz-sticker/) and asking the users intresting and engaging questions.
 5. Sharing memes or quotes and using the [slider ](https://www.wikihow.com/Use-the-Emoji-Slider-on-Instagram) on the stories asking the users for their reactions.
-
-
-
-
-
-
-
-
-
-
-
+6. Instagram [Highlights](https://www.businessinsider.com/how-to-add-highlights-on-instagram) is also one of the way to keep your users engaged whenever they want to see or read about the brand.
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211003-145544.jpg)
 
@@ -173,6 +164,8 @@ With the expanding trendings of Real life vs Reel life on social media networks,
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211004_141145.jpg)
 
+# Bottom line
+For every big and small Brands or companies Instagram is the perfect platform for growing the businesses of any kind from any corner of the world. 
 
 
 
