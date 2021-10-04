@@ -125,14 +125,14 @@ Going live and talking  about the products and brands at a times while answering
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_163903.jpg)
 
 ### * Geolocation
-Adding Geolocation or locals places on your location can be helpful in  generating business with the help local traders or local buyers other far away buyers.
+Adding Geolocation or locals places on your location can be helpful in  generating business with the help of local traders or local buyers other far away buyers.
 
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_183317.jpg)
 
 ## Instagram Marketing 
-Instagram marketing is becoming the most used amd running trends growing with the craze of aap. With different types of marketing techniques such as affiliate marketing, influence marketing, meme marketing, it is the great trait 
-to catch the target audience with the increase in brand awareness, sharping the business strategies, boost sales and interest the audience.
+Instagram marketing is becoming the most used and running trends growing with the craze of aap. With different types of marketing techniques such as affiliate marketing, influence marketing, meme marketing, it is the great trait 
+to catch the target audience with the increase in brand awareness, sharpening the business strategies, boost sales and interest the audience.
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_194157.jpg)
 
@@ -140,36 +140,37 @@ to catch the target audience with the increase in brand awareness, sharping the 
 
 
 ###  Affiliate Marketing
-Affiliate marketing is the most used type of marketing strategy used by the business account users, it's also one of the very effecting platform which allows the users to buy the direct video ads and sponsorships.
+Affiliate marketing is the most used type of marketing strategy used by the business account users, it's also one of the very affecting platform which allows the users to buy the direct video ads and sponsorships.
 
 Affiliate marketing for sure helps in generating, boosting and increasing the business.
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_194218.jpg)
 
 ### Influence Marketing 
-Influence marketing is one of the most growing marketing strategies which had resulted in sudden spead up in economy, big and small companies around the world hire the Influencers or famous personalities such as Celebrities, Cricketers, Athletes, Models, bloggers etc to do adds and sponser company products on different and personal platforms and accounts. For example Virat Kholi's adds about
-[Great Learning ](https://www.instagram.com/greatlearningofficial/?hl=en) app which has motivated large number of poeple to reach and download the app and subscribe it, another example is of M.S Dhoni
+Influence marketing is one of the most growing marketing strategies which had resulted in sudden speed up in economy, big and small companies around the world hire the Influencers or famous personalities such as Celebrities, Cricketers, Athletes, Models, bloggers etc to do ads and sponsored company products on different and personal platforms and accounts. For example Virat Kholi's adds about
+[Great Learning ](https://www.instagram.com/greatlearningofficial/?hl=en) app which has motivated large number of people to reach and download the app and subscribe it, another example is of M.S Dhoni
 [Sunfeast Yippee](https://www.instagram.com/sunfeast_yippee/?hl=en) which has charmed the large number of users and people of almost every group to try it.
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_201926.jpg)
 
 ### Meme Marketing 
 
-Meme marketing is also the effective type of marketing strategy used by the companies in large amount . Estimated and called as the future of marketing 
-tricks and its strategies, with the wide spreading of memes on almost every platform and social media apps it has gain and succeeded in catching the audience intrest, while trying to catch their determine needs,want of the target market.
+Meme marketing is also the effective type of marketing strategy used by the companies in large amounts . Estimated and called as the future of marketing 
+tricks and its strategies, with the wide spreading of memes on almost every platform and social media apps it has gained and succeeded in catching the audience interest, while trying to catch their determined needs,want of the target market.
 
 For example: In this meme [Nescafe](https://www.instagram.com/nescafe/) has been centralized resulting in its marketing even though secretly. 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_202003.jpg)
 
 In this Another example of meme 
-[Coffe with karan](https://www.instagram.com/koffeewithkarann/) the realty show has been targeted while two famous personalities has also been in the center attention.
+[koffe with karan](https://www.instagram.com/koffeewithkarann/) the reality show have been targeted while two famous personalities has also been in the center of  attention.
+
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_202022.jpg)
 
 
 ### Music Marketing.
 Music marketing has also been helpful for several advertising companies 
-while its continous running ads and sponsorships for the music apps and other 
+while its continuous running ads and sponsorships for the music apps and other 
 types of products and brands.
-Famous personalities and singers are mostly the center of these type of marketing strategies trying to target the normal audience because of their fantasy and followings on different social media platforms. For example
+Famous personalities and singers are mostly the center of these types of marketing strategies trying to target the normal audience because of their fantasy and followings on different social media platforms. For example
 [Spotify ](https://www.instagram.com/spotify/?hl=en) runs several ads with paid sponsorships to different famous celebrities and singers.
 
 
@@ -180,16 +181,16 @@ Famous personalities and singers are mostly the center of these type of marketin
 While familiar about the Instagram features, it also gives its users a chance to connect and link Instagram profile with other social media networks and the accounts,the idea behind posting to other social media networks like, [Tumblr](https://www.wikihow.com/Create-a-Tumblr-Account), 
 [Facebook ](https://www.cyberclick.net/numericalblogen/how-to-create-a-facebook-account-step-by-step), [Twitter ](https://metricool.com/create-a-twitter-account/) is very simply to promote the brands and the products to the audience using other social media networks.
 
-It's called as an awesome idea because linking and promoting to the audience outside the Instagram world can help in knowing target audience intrests and their ideas and about about the products and brand.
+It's called an awesome idea because linking and promoting to the audience outside the Instagram world can help in knowing target audience interests and their ideas and about the products and brand.
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/142e703ea96e72b2dde83509d8ebfea2.jpg)
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211004_111940.jpg)
 
 ## Real things on Instagram
-No matter how much posting about products,quality of content, stories, highlights,hastags, emojies, Geolocations,memes,gifs, Q&A's contests helps the brands in boosting their sales and while 90% of instagram content is visual and 10% is written content, studies has showed that according to the growing craze and deeps interest of the audience, users now a days have been found to be seemingly riveting in knowimg about the real and perosnal life of sellers with their engrossment and fascination about experimented live example. 
+No matter how much posting about products,quality of content, stories, highlights,hashtags, emojis, Geolocations,memes,gifs, Q&A's contests helps the brands in boosting their sales and while 90% of instagram content is visual and 10% is written content, studies has shown that according to the growing craze and deeps interest of the audience, users now a days have been found to be seemingly riveting in knowing about the real and personal life of sellers with their engrossment and fascination about experimented live example. 
 
-With the expanding trendings of Real life vs Reel life on social media networks, several strategic planners has announced it as a big part in amplifying future businesses.
+With the expanding trendings of Real life vs Reel life on social media networks, several strategic planners hasve nounced it as a big part in amplifying future businesses.
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211004_141220.jpg)
 
