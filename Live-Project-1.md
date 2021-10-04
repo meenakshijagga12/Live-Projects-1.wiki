@@ -144,7 +144,7 @@ No matter how much posting about products,quality of content, stories, highlight
 
 With the expanding trendings of Real life vs Reel life on social media networks, several strategic planners has announced it as a big part in amplifying future businesses.
 
-
+![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211004_141220.jpg)
 
 
 
