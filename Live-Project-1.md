@@ -6,8 +6,6 @@
  
 [Summary](#Summary)
 
-[Instagram promotions] (#Instagram promotions)
-
  ## Summary 
    Instagram is an awesome, useful and intresting platform to generate any kind 
    of small and big businesses other than sharing photos, videos and fun 
