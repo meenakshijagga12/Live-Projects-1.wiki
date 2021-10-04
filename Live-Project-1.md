@@ -4,11 +4,21 @@
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/acf4ba6fd987a68f0ca50adcd06c5e67.jpg) 
  
-
-[Instagram promotions](#Instagram promotions)
-
-
-
+[Summary](#Summary)
+[Instagram promotions](#Instagram-promotions)
+[Instagram features ](#Instagram-features)
+[Profile picture ](#Profile-picture)
+[Instagram stories and Post](#Instagram-stories-and-Post)
+[Live broadcasts & group chats](#Live-broadcasts-&-group-chats)
+[Geolocation](#Geolocation)
+[Instagram Marketing](#Instagram-Marketing)
+[Affiliate marketing](#Affiliate-Marketing)
+[Influence marketing](#Influence-Marketing)
+[Meme Marketing](#Meme-Marketing)
+[Music Marketing](#Music-Marketing)
+[Linking other accounts to Instagram](#Linking-other-accounts-to-Instagram)
+[Real things on Instagram](#Real-things-on-Instagram)
+[Bottom line](#Bottom-line)
 
 
  ## Summary 
@@ -115,14 +125,14 @@ to catch the target audience with the increase in brand awareness, sharping the 
 
 
 
-###  Affiliate marketing
+###  Affiliate Marketing
 Affiliate marketing is the most used type of marketing strategy used by the business account users, it's also one of the very effecting platform which allows the users to buy the direct video ads and sponsorships.
 
 Affiliate marketing for sure helps in generating, boosting and increasing the business.
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_194218.jpg)
 
-### Influence marketing 
+### Influence Marketing 
 Influence marketing is one of the most growing marketing strategies which had resulted in sudden spead up in economy, big and small companies around the world hire the Influencers or famous personalities such as Celebrities, Cricketers, Athletes, Models, bloggers etc to do adds and sponser company products on different and personal platforms and accounts. For example Virat Kholi's adds about
 [Great Learning ](https://www.instagram.com/greatlearningofficial/?hl=en) app which has motivated large number of poeple to reach and download the app and subscribe it, another example is of M.S Dhoni
 [Sunfeast Yippee](https://www.instagram.com/sunfeast_yippee/?hl=en) which has charmed the large number of users and people of almost every group to try it.
