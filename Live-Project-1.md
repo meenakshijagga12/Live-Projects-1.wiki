@@ -52,6 +52,14 @@ Instagram features like, [Profile picture ](https://skedsocial.com/blog/instagra
 ###  * Profile picture 
  Profile picture and personal bio are two of the Instagram feature out many others which can be really helpful in drawing attention towards the page, product and brand.
 
+1. With that we can add the questions sticker by running everday biz on our 
+   stories mentioning our products and asking them
+
+
+
+
+
+
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211003-145448.jpg)
 
 
