@@ -52,13 +52,6 @@ Instagram features like, [Profile picture ](https://skedsocial.com/blog/instagra
 ###  * Profile picture 
  Profile picture and personal bio are two of the Instagram feature out many others which can be really helpful in drawing attention towards the page, product and brand.
 
-1. With that we can add the questions sticker by running everday biz on our 
-   stories mentioning our products and asking them
-
-
-
-
-
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211003-145448.jpg)
 
@@ -67,8 +60,26 @@ Instagram features like, [Profile picture ](https://skedsocial.com/blog/instagra
 
 Posting about the products with [Call to Action ](https://www.plannthat.com/call-to-action-instagram/) on your stories or posts, using GIFs, emojies, [accounts tags](https://localiq.com/blog/how-to-tag-someone-on-instagram/), hastags etc, can interest the audience and revolutionize the brand sale.
 
-
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_151028.jpg)
+
+1. With that adding the questions sticker by running everday biz on the 
+   stories while mentioning the products and asking the users about their's or asking them what they like about the page, favorite book, music or why do they follow the page.
+2. Adding the [mentioning srickers](https://www.elitedaily.com/p/heres-how-to-use-instagrams-mention-sticker-to-easily-tag-your-friends-8773805) and 
+   giving the shoutout to rising creator of the month or a week.
+3. Using [poll stickers](https://about.instagram.com/blog/announcements/introducing-polls-in-instagram-stories) phasing about the weeks and asking the users about their's giving them two options.
+4. Using [quiz srickers ](https://later.com/blog/instagram-stories-quiz-sticker/) and asking the users intresting and engaging questions.
+5. Sharing memes or quotes and using the [slider ](https://www.wikihow.com/Use-the-Emoji-Slider-on-Instagram) on the stories asking the users for their reactions.
+
+
+
+
+
+
+
+
+
+
+
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211003-145544.jpg)
 
