@@ -135,7 +135,7 @@ While familiar about the Instagram features, it also gives its users a chance to
 
 It's called as an awesome idea because linking and promoting to the audience outside the Instagram world can help in knowing target audience intrests and their ideas and about about the products and brand.
 
-
+![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/142e703ea96e72b2dde83509d8ebfea2.jpg)
 
 
 
