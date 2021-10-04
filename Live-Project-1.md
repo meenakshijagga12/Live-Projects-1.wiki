@@ -36,9 +36,9 @@
 
 
  ## Summary 
-   Instagram is an awesome, useful and intresting platform to generate any kind 
+   Instagram is an awesome, useful and interesting platform to generate any kind 
    of small and big businesses other than sharing photos, videos and fun 
-   moments with the friends or loved ones. In a world with active users of 1 
+   moments with friends or loved ones. In a world with active users of 1 
    billion per month, 90% of instagram account users follow the business pages 
    where 50% to 60% of them get the information regarding new products through 
    the Instagram app.It also provides the various tool's to its Business 
@@ -47,7 +47,7 @@
     
    The main motive behind the business pages are to catch the target audience 
    anyhow whether using paid promotions such as paid ads, sponsorships, 
-   influential marketing, Instagram features, linking othern accounts to
+   influential marketing, Instagram features, linking other accounts to
    Instagram etc.
 
   
@@ -85,7 +85,7 @@ Instagram features like, [Profile picture ](https://skedsocial.com/blog/instagra
  [Live broadcasts ](https://www.socialmediaexaminer.com/how-to-use-instagram-live-video-chat-business/), [Sharing and repostings](https://sharethis.com/best-practices/2020/03/how-to-share-a-post-on-instagram/) of posts etc, has really helped its users to generate more opportunities and chances in a lot easier way.
 
 ###  * Profile picture 
- Profile picture and personal bio are two of the Instagram feature out many others which can be really helpful in drawing attention towards the page, product and brand.
+ Profile picture and personal bio are two of the Instagram features out of many others which can be really helpful in drawing attention towards the page, product and brand.
 
 Bio and profile picture should be actual name of the brand and profile picture should be of Company CEO, salesman or brand icon which always win in drawing usersmattwntions attention.
 
@@ -95,19 +95,19 @@ Bio and profile picture should be actual name of the brand and profile picture s
 
 ### * Instagram stories and Post
 
-Posting about the products with [Call to Action ](https://www.plannthat.com/call-to-action-instagram/) on your stories or posts, using GIFs, emojies, [accounts tags](https://localiq.com/blog/how-to-tag-someone-on-instagram/), hastags etc, can interest the audience and revolutionize the brand sale.
+Posting about the products with [Call to Action ](https://www.plannthat.com/call-to-action-instagram/) on your stories or posts, using gifs, emojis, [accounts tags](https://localiq.com/blog/how-to-tag-someone-on-instagram/), hashtags etc, can interest the audience and revolutionize the brand sale.
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_151028.jpg)
 
-These are some points which can help in engaging poeple towards your brand -:
-1. With that adding the questions sticker by running everday biz on the 
-   stories while mentioning the products and asking the users about their's or asking them what they like about the page, favorite book, music or why do they follow the page.
+These are some points which can help in engaging people towards your brand -:
+1. With that adding the questions sticker by running everyday biz on the 
+   stories while mentioning the products and asking the users about theirs or asking them what they like about the page, favorite book, music or why they follow the page.
 2. Adding the [mentioning srickers](https://www.elitedaily.com/p/heres-how-to-use-instagrams-mention-sticker-to-easily-tag-your-friends-8773805) and 
-   giving the shoutout to rising creator of the month or a week.
-3. Using [poll stickers](https://about.instagram.com/blog/announcements/introducing-polls-in-instagram-stories) phasing about the weeks and asking the users about their's giving them two options.
-4. Using [quiz srickers ](https://later.com/blog/instagram-stories-quiz-sticker/) and asking the users intresting and engaging questions.
+   giving the shoutout to the rising creator of the month or a week.
+3. Using [poll stickers](https://about.instagram.com/blog/announcements/introducing-polls-in-instagram-stories) phasing about the weeks and asking the users about their giving them two options.
+4. Using [quiz stickers](https://later.com/blog/instagram-stories-quiz-sticker/) and asking the users interesting and engaging questions.
 5. Sharing memes or quotes and using the [slider ](https://www.wikihow.com/Use-the-Emoji-Slider-on-Instagram) on the stories asking the users for their reactions.
-6. Instagram [Highlights](https://www.businessinsider.com/how-to-add-highlights-on-instagram) is also one of the way to keep your users engaged whenever they want to see or read about the brand.
+6. Instagram [Highlights](https://www.businessinsider.com/how-to-add-highlights-on-instagram) is also one of the ways to keep your users engaged whenever they want to see or read about the brand.
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/Screenshot_20211003-145544.jpg)
 
