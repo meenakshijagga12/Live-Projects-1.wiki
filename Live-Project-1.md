@@ -1,6 +1,6 @@
 
 # 5 Ways to Generate Business from Instagram 
-    Meenakshi jagga | 4 October 2021
+ Meenakshi Jagga | 4 October 2021
 
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/acf4ba6fd987a68f0ca50adcd06c5e67.jpg) 
  
