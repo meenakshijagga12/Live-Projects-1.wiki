@@ -129,4 +129,20 @@ Famous personalities and singers are mostly the center of these type of marketin
 ![](https://github.com/meenakshijagga12/Live-Projects-1/blob/main/20211003_205704.jpg)
 
 
+## Linking other accounts to Instagram 
+While familiar about the Instagram features, it also gives its users a chance to connect and link Instagram profile with other social media networks and the accounts,the idea behind posting to other social media networks like, [Tumblr](https://www.wikihow.com/Create-a-Tumblr-Account), 
+[Facebook ](https://www.cyberclick.net/numericalblogen/how-to-create-a-facebook-account-step-by-step), [Twitter ](https://metricool.com/create-a-twitter-account/) is very simply to promote the brands and the products to the audience using other social media networks.
+
+It's called as an awesome idea because linking and promoting to the audience outside the Instagram world can help in knowing target audience intrests and their ideas and about about the products and brand.
+
+
+
+
+
+
+
+
+
+
+
 
